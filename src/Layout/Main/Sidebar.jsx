@@ -93,15 +93,15 @@ const Sidebar = ({ collapsed, setCollapsed }) => {
         </Link>
       ),
     },
-      {
-      key: "/reportingAnalytics",
-      icon: renderIcon(Revenue, "/reportingAnalytics"),
-      label: (
-        <Link to="/reportingAnalytics">
-          {collapsed ? "" : "Reporting & Analytics"}
-        </Link>
-      ),
-    },
+    //   {
+    //   key: "/reportingAnalytics",
+    //   icon: renderIcon(Revenue, "/reportingAnalytics"),
+    //   label: (
+    //     <Link to="/reportingAnalytics">
+    //       {collapsed ? "" : "Reporting & Analytics"}
+    //     </Link>
+    //   ),
+    // },
     {
       key: "/totalEarnings",
       icon: renderIcon(Revenue, "/totalEarnings"),
@@ -146,13 +146,13 @@ const Sidebar = ({ collapsed, setCollapsed }) => {
     // },
   
 
-    {
-      key: "/userManagement",
-      icon: renderIcon(loginCredentials, "/userManagement"),
-      label: (
-        <Link to="/userManagement">{collapsed ? "" : "User Management"}</Link>
-      ),
-    },
+    // {
+    //   key: "/userManagement",
+    //   icon: renderIcon(loginCredentials, "/userManagement"),
+    //   label: (
+    //     <Link to="/userManagement">{collapsed ? "" : "User Management"}</Link>
+    //   ),
+    // },
     {
       key: "subMenuSetting",
       icon: renderIcon(Settings, "subMenuSetting"),
@@ -217,7 +217,7 @@ const Sidebar = ({ collapsed, setCollapsed }) => {
   return (
     <div
       className="h-full flex flex-col bg-white border-r border-primary transition-all duration-300"
-      style={{ width: collapsed ? 80 : 250 }}
+      style={{ width: collapsed ? 80 : 320 }}
     >
       {/* Toggle Button */}
       <div
@@ -233,9 +233,9 @@ const Sidebar = ({ collapsed, setCollapsed }) => {
 
       {/* Logo + Upload */}
       {!collapsed && (
-        <div className="flex flex-col items-center py-4">
+        <div className="flex ml-6 py-4">
           <Link to={"/"}>
-            <img src={logo} alt="logo" className="w-40 h-40 object-contain" />
+            <img src={logo} alt="logo" className="w-32 h-32 object-contain" />
           </Link>
           {/* <Upload beforeUpload={handleLogoUpload} showUploadList={false}>
             <Button size="small" icon={<UploadOutlined />} className="mt-2">
